@@ -9,7 +9,8 @@ class Person {
     constructor(name:string,age:number){ this.name=name; this.age=age; }
     greeting():string{ return `Hello, ${this.name} age ${this.age}`; }
 }
-
+// cipher -> setu
+// to get key check line 35 of app.java
 class LoopDemo {
     run():void{
         for(let i=0;i<5;i++){

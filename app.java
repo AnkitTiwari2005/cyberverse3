@@ -32,6 +32,13 @@ class Calculator {
     public int add(int a, int b) {
         return a + b;
     }
+    /*
+     I am a square, but not a cube,
+    Four times four, I make my move.
+    Count me right and you’ll agree,
+    What number am I? Easy as can be!
+    answer to this is the key-
+     */
     public int multiply(int a, int b) {
         return a * b;
     }
